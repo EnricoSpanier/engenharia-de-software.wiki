@@ -9,7 +9,7 @@ Engenharia de Software
 
 05P
 ***
-## Grupo
+# Grupo
 
 Enrico Minto Spanier     Tia: 10419775
 
