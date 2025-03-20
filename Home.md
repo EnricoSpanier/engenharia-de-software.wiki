@@ -1,4 +1,4 @@
-### [Portaria Fluida](https://github.com/EnricoSpanier/engenharia-de-software/wiki/Portaria-Fluida)
+# [Portaria Fluida](https://github.com/EnricoSpanier/engenharia-de-software/wiki/Portaria-Fluida)
 
 
 
@@ -9,7 +9,7 @@ Engenharia de Software
 
 05P
 ***
-# Grupo
+## Grupo
 
 Enrico Minto Spanier     Tia: 10419775
 
