@@ -15,7 +15,8 @@ Um grande problema de portarias é a adaptação e o treinamento de novos funcio
 ![WhatsApp Image 2025-03-19 at 14 15 49 (1)](https://github.com/user-attachments/assets/3057010e-24a6-4058-a225-fb04350fd8e9)
 
 2	Contexto de Negócio e Processos
-[Apresente de forma objetiva o contexto de negócio de seu projeto]
+
+- O sistema tem como objetivo agilizar e aumentar a eficiência de questões do dia a dia de uma portaria, e facilitar a troca de funcionários caso necessário. 
 
 2.1	Modelo de Negócio Proposto
 
