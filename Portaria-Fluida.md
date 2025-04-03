@@ -4,7 +4,9 @@ O objetivo geral do projeto é facilitar a entrada de novos funcionários nas em
 
 ## 1.1	Necessidade de Negócio
 
-Um grande problema de portarias é a adaptação e o treinamento de novos funcionários gerando ineficiência no processo de contratação, dessa forma nosso software, foi criado para minimizar o tempo de adaptação e treinamento de novos funcionários.
+Nas portarias, a ineficiência na contratação decorre do longo período de adaptação além do treinamento do novo funcionário. Nosso software foi criado para agilizar essa integração.
+
+***(Garantido que o problema é adaptação, já que um dos integrantes conhece uma pessoa que trabalho na área)***
 
 ## 1.2	Visão atual do Negócio
 
