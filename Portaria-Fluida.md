@@ -10,11 +10,11 @@ Nas portarias, a ineficiência na contratação decorre do longo período de ada
 
 ## 1.2	Visão atual do Negócio
 
-![WhatsApp Image 2025-03-19 at 14 15 49](https://github.com/user-attachments/assets/0f193f56-70df-4394-8b9f-c6e42c0b383f)
+![DiagramaAtividade_entrega](https://github.com/user-attachments/assets/7dec7949-8efa-45c2-ad58-6ed54f59743c)
 
-![WhatsApp Image 2025-03-19 at 14 15 48](https://github.com/user-attachments/assets/1b40ed8d-98bc-4b4b-812f-bf9117e201e4)
+![DiagramaAtividade_morador](https://github.com/user-attachments/assets/9229f93b-e5ee-4a9c-9e94-bb2e3ef365be)
 
-![WhatsApp Image 2025-03-19 at 14 15 49 (1)](https://github.com/user-attachments/assets/3057010e-24a6-4058-a225-fb04350fd8e9)
+![DiagramaAtividade_visitante](https://github.com/user-attachments/assets/b8c3cfd5-5798-4cfb-beb5-7a1da9ded533)
 
 # 2	Contexto de Negócio e Processos
 
