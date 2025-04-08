@@ -1,12 +1,12 @@
 # 1	Objetivo
 
-O objetivo geral do projeto é facilitar a entrada de novos funcionários nas empresas de portaria facilitando esses a se adaptarem as peculiaridades da portaria aonde foram escalados, usando um sistema de "manuais" que serão atualizados e comentados pelos funcionários que já trabalham na portaria, assim diminuindo os impactos negativos na velocidade e eficiência da portaria por conta de novas contratações.
+O objetivo principal do projeto é reduzir o impacto causado pela adaptação de novos colaboradores na portaria, garantindo que a eficiência, segurança e agilidade desse setor sejam mantidas. Além disso, busca-se otimizar o processo de adaptação, tornando-o mais rápido e eficaz.
 
 ## 1.1	Necessidade de Negócio
 
-Nas portarias, a ineficiência na contratação decorre do longo período de adaptação além do treinamento do novo funcionário. Nosso software foi criado para agilizar essa integração.
+Nas portarias, o processo de contratação muitas vezes se torna ineficiente devido ao extenso período de adaptação e treinamento dos novos colaboradores. Com o nosso software, buscamos acelerar essa integração, garantindo maior eficiência e eficácia na adaptação.
 
-***(Garantido que um problema é adaptação, já que um dos integrantes conhece uma pessoa que trabalho na área)***
+***(Garantimos que um problema é adaptação, já que um dos integrantes conhece uma pessoa que trabalhou na área)***
 
 ## 1.2	Visão atual do Negócio
 
@@ -53,7 +53,7 @@ Fluxo básico
 Fluxo alternativo 1	
 ...	
 Fluxo alternativo n	
-Pós-condições	
+Pós condições	
 
 [Pode ser substituído por um diagrama de sequência – mostrando interação entre Ator e Sistema]
 
