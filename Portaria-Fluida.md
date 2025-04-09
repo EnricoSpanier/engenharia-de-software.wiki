@@ -42,7 +42,8 @@ Nas portarias, o processo de contratação muitas vezes se torna ineficiente dev
 # 3	Casos de Uso e Requisitos
 
 ## 3.1	Diagrama de Casos de Uso 
-[Diagrama de casos de uso]
+
+![Caso_de_uso_Portaria](https://github.com/user-attachments/assets/1a8f5c3f-e8f7-46c4-8ce0-4aac2a9d0797)
 
 ## 3.2	Especificação do Cenário de Caso de Uso (opcional)
 
@@ -64,17 +65,26 @@ Pós condições
 ## 3.4	Protótipo
 
 ## 3.5	Requisitos Funcionais
-Tabela 1 - Lista de Requisitos funcionais
-ID RF	Descrição
-	
-	
-	
+
+| **ID**  | **RF** | **Descrição** |
+| ------------- | ------------- |------------- |
+| **RF2** | **Controle de Acesso** | Registrar visitantes e autorizar entrada utilizando reconhecimento facial. |
+| **RF2** | **Cadastro de Moradores** | Permitir o cadastro e atualização de informações dos moradores. |
+| **RF3** | **Registro de Biometria Facial** | Integrar dados faciais ao perfil dos moradores. |
+| **RF4** | **Gerenciamento de Encomendas** | Registrar e notificar moradores sobre encomendas recebidas. |
+| **RF5** | **Monitoramento de Áreas Comuns** | Gerenciar reservas e aluguel de áreas como salão de festas. | 
+| **RF6** | **Acesso a Câmeras** | Permitir ao porteiro monitorar câmeras e acessar gravações. |
 	
 
 ## 3.6	Requisitos Não Funcionais
 
-Tabela 2 - Lista de Requisitos não funcionais
-ID RNF	Descrição	Classificação
+| **ID** | **RNF** | **Descrição** | 
+| ------------- | ------------- |------------- |
+| **RF1** | **Segurança** | Proteger informações biométricas e pessoais contra acessos não autorizados. | 
+| **RF2** | **Desempenho** | Garantir autenticação facial em até 2 segundos. | 
+| **RF3** | **Escalabilidade** | Suportar aumento de dados e usuários sem perda de desempenho. | 
+| **RF4** | **Disponibilidade** | Garantir funcionamento 99,9% do tempo, com recuperação rápida de falhas. | 
+| **RF5** | **Usabilidade** | Oferecer interface simples e intuitiva para porteiros e moradores. |
 		
 		
 		
