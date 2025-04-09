@@ -34,7 +34,8 @@ Nas portarias, o processo de contratação muitas vezes se torna ineficiente dev
 
 
 ## 2.2	Diagrama de Classes de Domínio
-[Coloque aqui o Diagrama de Classes de Domínio]
+
+![Diagrama de classe de dominio (1)](https://github.com/user-attachments/assets/10dad5eb-bcb3-47b6-a0ec-727ea8295273)
 
 [Elabore um dicionário de Dados do diagrama de Classes de Dominio – Tabela com Nome da Classe e breve descrição do classe]
 
