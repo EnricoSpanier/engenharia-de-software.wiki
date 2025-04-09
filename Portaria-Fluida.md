@@ -69,6 +69,11 @@ Pós condições
 
 
 ## 3.4	Protótipo
+![Cadastro_morador](https://github.com/user-attachments/assets/4282d7c5-dec9-4114-aef2-a88ca0922e97)
+
+![Registro_encomenda](https://github.com/user-attachments/assets/5aad50c0-ec9b-4b73-9e23-7ff472cb4409)
+
+![Interface_scanner](https://github.com/user-attachments/assets/4a5b46ff-095e-4f10-935a-90da6d692811)
 
 ## 3.5	Requisitos Funcionais
 
