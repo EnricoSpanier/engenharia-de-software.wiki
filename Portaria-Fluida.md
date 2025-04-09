@@ -60,7 +60,11 @@ Pós condições
 [Pode ser substituído por um diagrama de sequência – mostrando interação entre Ator e Sistema]
 
 ## 3.3	Diagrama de Estados
-[Diagrama de Estados para uma Entidade de Negócio]
+![Diagrama_de_estados_Encomenda](https://github.com/user-attachments/assets/02a39dd9-d226-41b3-8e6b-15a2fb482bf4)
+![Diagrama_de_estados_Morador](https://github.com/user-attachments/assets/72fb979f-30f6-4228-aa0c-735514c49097)
+![Diagrama_de_estados_Visitante](https://github.com/user-attachments/assets/0bad2824-2e6f-4550-8a7f-6edff4803d7d)
+
+
 
 ## 3.4	Protótipo
 
