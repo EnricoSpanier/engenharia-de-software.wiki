@@ -1,4 +1,4 @@
-# [Portaria Innteligente](https://github.com/EnricoSpanier/engenharia-de-software/wiki/Portaria-Fluida)
+# [Portaria Inteligente](https://github.com/EnricoSpanier/engenharia-de-software/wiki/Portaria-Fluida)
 
 
 
