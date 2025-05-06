@@ -43,7 +43,8 @@ Nas portarias, o processo de contratação muitas vezes se torna ineficiente dev
 
 ## 3.1	Diagrama de Casos de Uso 
 
-![Caso_de_uso_Portaria](https://github.com/user-attachments/assets/1a8f5c3f-e8f7-46c4-8ce0-4aac2a9d0797)
+![Diagrama de caso de Uso](https://github.com/user-attachments/assets/3ffd7b4f-5b10-4869-8df6-b1bc2238043b)
+
 
 ## 3.2	Especificação do Cenário de Caso de Uso (opcional)
 
