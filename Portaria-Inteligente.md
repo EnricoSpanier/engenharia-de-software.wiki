@@ -107,15 +107,15 @@ Pós condições
 
 Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequência – devem ficar evidente a distribuição entre os objetos Fronteira, Controller e os Objetos Entidade que participam da realização dos casos de uso.
 
- ## 3.1 – Diagrama de Sequencia Casos de uso X 
+## 4.1 – Diagrama de Sequencia Casos de uso X 
 
-## 3.2 – Diagrama de Sequencia Casos de uso Y 
+## 4.2 – Diagrama de Sequencia Casos de uso Y 
 
 
 
 [Elaborar o Diagrama de Classes de Projeto a partir dos diagramas de sequencia]
 
-## 3.3 – Diagrama de Classes
+## 4.3 Diagrama de Classes de Projeto
 ![Diagrama de Classe de Projeto](https://github.com/user-attachments/assets/b5f6e93f-e825-48b3-b966-e7627b59bbc4)
 
 
