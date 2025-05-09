@@ -306,7 +306,8 @@ Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequê
 
 
 # 5	Modelos de Componentes
-[Colocar aqui o diagrama de componentes desenvolvidos a partir dos Modelos de Projeto]
+![Diagrama_de_componentes](https://github.com/user-attachments/assets/6a6c7836-1003-4cf8-b6ee-2d6a13d5a37d)
+
 Figura 4 – Diagrama de Componentes
 
 [explicitar a especificação da interface implementada pelo componente de software no modelo]
