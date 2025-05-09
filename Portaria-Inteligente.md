@@ -314,9 +314,11 @@ Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequê
 
 
 # 6	Arquitetura em Camadas
-[explicitar a divisão em camadas lógicas e a distribuição dos componentes e módulos em cada camada]
+
+![DiagramaDeArquiteturaEmCamadas](https://github.com/user-attachments/assets/805caf55-1876-4681-8502-619a0dbfc696)
+
 
 # 7	Modelo de Implantação
-Elaborar um diagrama de Deployment para o projeto apresentando a tecnologia que será utilizada em cada camada da arquitetura
 
-Figura X – Diagrama de Deployment
+![DiagramaDeModeloDeImplantação](https://github.com/user-attachments/assets/5630462e-2ca3-4c0b-876d-98a8039b06b0)
+
