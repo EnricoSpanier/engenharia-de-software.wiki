@@ -296,8 +296,9 @@ Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequê
 
 ![DiagramaDeSequencia(CadastrarMorador_Visitante)](https://github.com/user-attachments/assets/d66bd8a9-138c-4a4d-bd3d-ac9009e358fb)
 
-## 4.2 – Diagrama de Sequencia Casos de uso Y 
+## 4.2 – Diagrama de Sequencia Casos de uso Reservar áreas Comuns 
 
+![ReservarAreaComum](https://github.com/user-attachments/assets/4c26f2f3-aed0-48d4-a702-cdc6a32c1737)
 
 
 [Elaborar o Diagrama de Classes de Projeto a partir dos diagramas de sequencia]
