@@ -292,7 +292,9 @@ Nas portarias, o processo de contratação muitas vezes se torna ineficiente dev
 
 Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequência – devem ficar evidente a distribuição entre os objetos Fronteira, Controller e os Objetos Entidade que participam da realização dos casos de uso.
 
-## 4.1 – Diagrama de Sequencia Casos de uso X 
+## 4.1 – Diagrama de Sequencia Casos de uso Cadastrar Morador/Visitante
+
+![DiagramaDeSequencia(CadastrarMorador_Visitante)](https://github.com/user-attachments/assets/d66bd8a9-138c-4a4d-bd3d-ac9009e358fb)
 
 ## 4.2 – Diagrama de Sequencia Casos de uso Y 
 
