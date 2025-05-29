@@ -323,6 +323,10 @@ Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequê
 
 ![DiagramaDeModeloDeImplantação](https://github.com/user-attachments/assets/5630462e-2ca3-4c0b-876d-98a8039b06b0)
 
+# 8 Diagrama de pacotes
+
+![Diagrama_pacote](https://github.com/user-attachments/assets/362181e7-dd07-4ae4-a8e6-e267455ecb88)
+
 # 9 Documentação de plano de teste.
 
 Documentação de planos de teste
