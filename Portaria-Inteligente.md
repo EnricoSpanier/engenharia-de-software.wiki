@@ -310,7 +310,8 @@ Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequê
 
 # 5	Modelos de Componentes
 
-![Diagrama_de_componentes](https://github.com/user-attachments/assets/6a6c7836-1003-4cf8-b6ee-2d6a13d5a37d)
+![image](https://github.com/user-attachments/assets/f9381e2b-c564-4b52-b5f6-d086008c4736)
+
 
 
 # 6	Arquitetura em Camadas
