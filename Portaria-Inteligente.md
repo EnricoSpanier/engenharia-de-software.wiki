@@ -322,3 +322,33 @@ Devem ser aplicados os padrões GRASP no desenvolvimento dos diagramas de sequê
 
 ![DiagramaDeModeloDeImplantação](https://github.com/user-attachments/assets/5630462e-2ca3-4c0b-876d-98a8039b06b0)
 
+# 9 Documentação de plano de teste.
+
+Documentação de planos de teste
+
+Objetivo:
+	O objetivo desta documentação de planos de teste é criar métodos para testar o sistema e definis métricas que validem as funcionalidades do sistema. Os testes incluirão casos positivos e casos negativos, além de validações de regras de negócios.
+Escopo:
+	O projeto de testes a seguir será feito com base em no caso de uso “Cadastrar morador/visitante”. Também será abordado o cadastro de veículos pois esta relacionado com o cadastro de morador.
+
+Abordagem:
+	Como definido acima, a abordagem para gerar os testes será feita sobre os casos de uso, neste caso, apenas o caso de uso central. Os elementos fundamentais do caso serão apresentados em seguida para melhorar o entendimento de como os testes funcionaram.
+
+
+Pré-condições do caso de uso:
+	Porteiro esta logado no terminal da portaria.
+Estória:
+        O porteiro necessita cadastrar um novo morador no sistema do condomínio. O morador informa os dados pessoais corretamente, realiza tambem o cadastro de seu rosto. Além disso, ele cadastra as informações de seu veiculo no sistema
+	
+![image](https://github.com/user-attachments/assets/5f76ebab-f9bb-4f64-9302-24ea4f336143)
+
+![image](https://github.com/user-attachments/assets/ac73889c-9e96-46d1-a011-b4738ff1e3ad)
+
+![image](https://github.com/user-attachments/assets/7a319422-d4f8-4852-b564-e291fbaaf1df)
+
+
+
+
+
+
+
